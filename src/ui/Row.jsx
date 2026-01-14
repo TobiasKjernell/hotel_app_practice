@@ -11,7 +11,7 @@ const Row = styled.div.attrs((props) => ({
 
       ${(props) => props.type === 'vertical' &&
     css`flex-direction: column;
-        gap: 1.6rem;`}
+        gap: 1.6rem;` } 
 
 `
 
